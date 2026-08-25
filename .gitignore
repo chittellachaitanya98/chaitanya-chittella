@@ -1,0 +1,9 @@
+.DS_Store
+*.log
+refs/
+preview-*.png
+stills/src/
+stills/_*.py
+world.hand.js
+world.hud.js
+_cap.js
